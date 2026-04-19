@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Calendar body -->
+  <rect x="4" y="7" width="24" height="21" rx="3" fill="#b44b73"/>
+  <!-- Header band -->
+  <rect x="4" y="7" width="24" height="8" rx="3" fill="#903c5c"/>
+  <rect x="4" y="11" width="24" height="4" fill="#903c5c"/>
+  <!-- Binding pegs -->
+  <rect x="10" y="4" width="3" height="7" rx="1.5" fill="#481e2e"/>
+  <rect x="19" y="4" width="3" height="7" rx="1.5" fill="#481e2e"/>
+  <!-- Grid dots representing days -->
+  <circle cx="11" cy="21" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="16" cy="21" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="21" cy="21" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="11" cy="25" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="16" cy="25" r="1.5" fill="white" opacity="0.5"/>
+</svg>

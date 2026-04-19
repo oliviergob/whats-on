@@ -1,0 +1,60 @@
+--color-silver-50: #f4f0f0;
+--color-silver-100: #e9e2e2;
+--color-silver-200: #d3c5c5;
+--color-silver-300: #bda8a8;
+--color-silver-400: #a78b8b;
+--color-silver-500: #916e6e;
+--color-silver-600: #745858;
+--color-silver-700: #574242;
+--color-silver-800: #3a2c2c;
+--color-silver-900: #1d1616;
+--color-silver-950: #140f0f;
+
+--color-bone-50: #f8f4ed;
+--color-bone-100: #f0e9db;
+--color-bone-200: #e1d2b7;
+--color-bone-300: #d3bc92;
+--color-bone-400: #c4a66e;
+--color-bone-500: #b5904a;
+--color-bone-600: #91733b;
+--color-bone-700: #6d562c;
+--color-bone-800: #48391e;
+--color-bone-900: #241d0f;
+--color-bone-950: #19140a;
+
+--color-almond-silk-50: #f6f0ef;
+--color-almond-silk-100: #ede1de;
+--color-almond-silk-200: #dbc3bd;
+--color-almond-silk-300: #c9a59c;
+--color-almond-silk-400: #b7877b;
+--color-almond-silk-500: #a4695b;
+--color-almond-silk-600: #845448;
+--color-almond-silk-700: #633f36;
+--color-almond-silk-800: #422a24;
+--color-almond-silk-900: #211512;
+--color-almond-silk-950: #170f0d;
+
+--color-smoky-rose-50: #f5efef;
+--color-smoky-rose-100: #ecdfe0;
+--color-smoky-rose-200: #d8c0c1;
+--color-smoky-rose-300: #c5a0a1;
+--color-smoky-rose-400: #b18182;
+--color-smoky-rose-500: #9e6163;
+--color-smoky-rose-600: #7e4e4f;
+--color-smoky-rose-700: #5f3a3b;
+--color-smoky-rose-800: #3f2728;
+--color-smoky-rose-900: #201314;
+--color-smoky-rose-950: #160e0e;
+
+--color-wine-plum-50: #f7edf1;
+--color-wine-plum-100: #f0dbe3;
+--color-wine-plum-200: #e1b7c7;
+--color-wine-plum-300: #d293ab;
+--color-wine-plum-400: #c36f8f;
+--color-wine-plum-500: #b44b73;
+--color-wine-plum-600: #903c5c;
+--color-wine-plum-700: #6c2d45;
+--color-wine-plum-800: #481e2e;
+--color-wine-plum-900: #240f17;
+--color-wine-plum-950: #190b10;
+

@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * CSS custom properties are auto-generated from src/theme/tokens.ts by the
+ * Tailwind plugin in tailwind.config.ts.  Do NOT add --color-* overrides
+ * here — edit tokens.ts instead to retheme the whole app in one place.
+ *
+ * Amplify UI theme tokens are injected by the <ThemeProvider> in App.tsx
+ * via createTheme(), so no --amplify-* overrides are needed here either.
+ */
+
+/* =============================================================================
+   Base
+   ============================================================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  /* Prevent layout shift from scrollbar appearing */
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Safe area insets for notched phones */
+#root {
+  min-height: 100dvh;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* =============================================================================
+   Typography
+   ============================================================================= */
+
+h1, h2, h3 {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+/* =============================================================================
+   Amplify Authenticator layout overrides
+   ============================================================================= */
+
+[data-amplify-authenticator] {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-canvas);
+}
+
+[data-amplify-authenticator] [data-amplify-router] {
+  background-color: var(--color-surface);
+  border-color: var(--color-rule);
+}
+
+/* Tab buttons (Sign In / Create Account) */
+.amplify-tabs__item {
+  font-family: 'Inter', system-ui, sans-serif !important;
+  font-size: 14px !important;
+}
+
+/* =============================================================================
+   Utilities
+   ============================================================================= */
+
+/* Hide scrollbar visually but keep it functional */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Prevent double-tap zoom on interactive elements */
+button, a {
+  touch-action: manipulation;
+}
+
+/* Focus ring — accessible but styled to theme */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
